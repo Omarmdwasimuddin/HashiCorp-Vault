@@ -127,3 +127,9 @@ export class AppController {
 }
 ```
 ---
+
+####
+```bash
+npx nx serve api-app
+```
+---
