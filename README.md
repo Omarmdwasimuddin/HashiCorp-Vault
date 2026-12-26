@@ -22,3 +22,6 @@ http://localhost:8200/ui/vault/auth
 ---
 > click koro---> secret ---> Create secret
 <img width="1193" height="334" alt="image" src="https://github.com/user-attachments/assets/a187c984-8404-454e-8c10-51ffc3c79aff" />
+
+> path daw.
+<img width="1145" height="111" alt="image" src="https://github.com/user-attachments/assets/6260e32c-41fa-457b-9f06-d473bf16cfa2" />
