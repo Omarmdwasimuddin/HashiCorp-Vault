@@ -132,4 +132,11 @@ export class AppController {
 ```bash
 npx nx serve api-app
 ```
+<img width="772" height="150" alt="image" src="https://github.com/user-attachments/assets/209cc5ec-a062-4216-8c95-ea2f62595153" />
+
+```bash
+http://localhost:3000/api/db-config
+```
+<img width="622" height="350" alt="image" src="https://github.com/user-attachments/assets/29d13297-221d-4517-878c-f4fed24e510c" />
+
 ---
