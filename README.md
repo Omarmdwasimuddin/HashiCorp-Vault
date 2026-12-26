@@ -9,3 +9,9 @@ docker run -d --name vault-dev \
   hashicorp/vault
 ```
 ---
+
+#### browser e nicher link paste kore click koro
+```bash
+http://localhost:8200/ui/vault/auth
+```
+---
