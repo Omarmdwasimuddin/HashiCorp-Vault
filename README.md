@@ -43,4 +43,7 @@ npm i -D @nx/nest
 ```bash
 npx nx g @nx/nest:app api-app
 ```
+```bash
+npm i node-vault
+```
 ---
