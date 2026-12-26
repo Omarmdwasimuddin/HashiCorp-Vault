@@ -37,4 +37,7 @@ http://localhost:8200/ui/vault/auth
 ```bash
 npx create-nx-workspace@latest vault-demo-app
 ```
+```bash
+npm i -D @nx/nest
+```
 ---
