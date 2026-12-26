@@ -14,4 +14,7 @@ docker run -d --name vault-dev \
 ```bash
 http://localhost:8200/ui/vault/auth
 ```
+<img width="793" height="848" alt="image" src="https://github.com/user-attachments/assets/3b49c0f4-ddba-49fd-b320-3ba502e621ba" />
+
 ---
+
