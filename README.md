@@ -16,5 +16,8 @@ http://localhost:8200/ui/vault/auth
 ```
 <img width="793" height="848" alt="image" src="https://github.com/user-attachments/assets/3b49c0f4-ddba-49fd-b320-3ba502e621ba" />
 
+> Token e daw `my-super-secret-token`
+<img width="795" height="850" alt="image" src="https://github.com/user-attachments/assets/e72cfe91-0d2d-407a-b5c7-33e751532aac" />
+
 ---
 
