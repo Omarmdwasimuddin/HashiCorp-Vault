@@ -20,5 +20,5 @@ http://localhost:8200/ui/vault/auth
 <img width="795" height="850" alt="image" src="https://github.com/user-attachments/assets/e72cfe91-0d2d-407a-b5c7-33e751532aac" />
 
 ---
-> click koro---> secret ---> Create secrete
+> click koro---> secret ---> Create secret
 <img width="1193" height="334" alt="image" src="https://github.com/user-attachments/assets/a187c984-8404-454e-8c10-51ffc3c79aff" />
