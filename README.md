@@ -40,4 +40,7 @@ npx create-nx-workspace@latest vault-demo-app
 ```bash
 npm i -D @nx/nest
 ```
+```bash
+npx nx g @nx/nest:app api-app
+```
 ---
