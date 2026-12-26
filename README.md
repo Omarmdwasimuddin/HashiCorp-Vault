@@ -26,7 +26,7 @@ http://localhost:8200/ui/vault/auth
 > path daw--->
 <img width="1145" height="111" alt="image" src="https://github.com/user-attachments/assets/6260e32c-41fa-457b-9f06-d473bf16cfa2" />
 
-> Secret data er 1st field e daw---> DATABASE_URL ---> 2nd field e eccha moto password daw--->click koro: Add and Save button 
+> Secret data er 1st field e daw---> DATABASE_URL ---> 2nd field e eccha moto url daw--->click koro: Add and Save button 
 <img width="1138" height="295" alt="image" src="https://github.com/user-attachments/assets/c09add0f-db32-4dfe-873d-840ddc5ab4bc" />
 
 <img width="1265" height="742" alt="image" src="https://github.com/user-attachments/assets/45f05e3f-1cd2-4264-a70d-44c6210db71d" />
